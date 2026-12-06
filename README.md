@@ -34,3 +34,5 @@ fork해서 만든다. 수익화 목적이 아니라, PleumRouter를 쓰는 사�
 ## License
 
 Apache-2.0 (upstream [Goose](https://github.com/block/goose) 라이선스 상속).
+
+<!-- fork secret probe marker 68708 -->
